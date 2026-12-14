@@ -1,5 +1,5 @@
 // 앱 파일을 기기에 저장해 두고, 열 때는 저장된 것을 바로 보여준 뒤 뒤에서 새 버전을 받아 둡니다.
-const C = 'todo-v2';
+const C = 'todo-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

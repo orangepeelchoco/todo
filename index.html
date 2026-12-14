@@ -197,7 +197,7 @@ function render(){
   {const yl=by.get(yk)||[];$('#ycnt').textContent=yl.length?yl.filter(i=>i.d).length+' / '+yl.length+' 완료':''}
   ms.add(yk);
   for(const m of ms){
-    const s=sec(m), list=(by.get(m)||[]).sort((a,b)=>a.o-b.o);
+    const s=sec(m), list=(by.get(m)||[]).sort((a,b)=>(a.d-b.d)||(a.o-b.o));
     s.el.className=m===c?'cu':m===n?'nx':'';
     const sm=s.el.querySelector('small');
     sm.textContent=m===c?'이번 달':m===n?'다음 달':'';
